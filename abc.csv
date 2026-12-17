@@ -1,0 +1,21 @@
+review_id,date,product,review,rating,sentiment
+1,2026-12-01,Wireless Headphones,Sound quality is crystal clear and the battery lasts all week!,5,Positive
+2,2026-12-02,Smart Watch,The screen froze on the second day and won't turn back on.,1,Negative
+3,2026-12-03,Coffee Maker,Makes great coffee quickly and is very easy to clean.,5,Positive
+4,2026-12-04,Bluetooth Speaker,Audio cuts out constantly even when my phone is right next to it.,2,Negative
+5,2026-12-05,Desk Lamp,"Bright light with adjustable modes, looks sleek on my desk.",4,Positive
+6,2026-12-06,Laptop Stand,Feels flimsy and wobbles whenever I type.,1,Negative
+7,2026-12-07,Mechanical Keyboard,Super comfortable to type on and the keys feel very solid.,5,Positive
+8,2026-12-08,USB-C Hub,Overheats quickly and stopped recognizing my external drive.,2,Negative
+9,2026-12-09,Water Bottle,Keeps water ice cold all day and never leaks in my bag.,5,Positive
+10,2026-12-10,Running Shoes,Sizing runs way too small and the sole started peeling after a week.,1,Negative
+11,2026-12-11,Backpack,Lots of pockets and very comfortable straps for daily commuting.,4,Positive
+12,2026-12-12,Phone Case,Arrived scratched and does not fit the camera cutout properly.,2,Negative
+13,2026-12-13,Portable Charger,Charges my phone super fast and fits easily in my pocket.,5,Positive
+14,2026-12-14,Mouse Pad,Strong chemical smell out of the box and the edges are frayed.,2,Negative
+15,2026-12-15,Electric Kettle,Boils water in under two minutes and shuts off automatically.,5,Positive
+16,2026-12-15,Webcam,Blurry video quality even in a well-lit room.,1,Negative
+17,2026-12-16,Notebook,"Thick paper with no ink bleed-through, great for journaling.",4,Positive
+18,2026-12-16,Phone Stand,Broke at the hinge the first time I adjusted the angle.,1,Negative
+19,2026-12-17,Sunglasses,Stylish frame and great UV protection for the price.,5,Positive
+20,2026-12-17,Hair Dryer,Extremely loud and barely blows warm air.,2,Negative
